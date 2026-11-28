@@ -1,0 +1,17 @@
+theme: minima
+title: 墨池夜曲
+description: inkwell-nocturne 的写作角落
+author: inkwell-nocturne
+
+# 站点语言与时区
+lang: zh-CN
+timezone: Asia/Shanghai
+
+# 显示设置
+show_excerpts: true
+header_pages:
+  - about.md
+
+# 如果你之后绑定了自己的域名，取消下面两行注释并改成你的域名
+# url: "https://你的域名.com"
+# baseurl: ""
